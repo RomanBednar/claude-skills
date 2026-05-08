@@ -27,6 +27,7 @@ Install the plugin:
 | Skill | Description |
 |-------|-------------|
 | [test-plan](skills/test-plan/) | IEEE 829-inspired test plan authoring and execution |
+| [wstg](skills/wstg/) | OWASP WSTG v4.2 — web application penetration testing methodology (91 test cases, 12 categories) |
 
 ## Adding a New Skill
 

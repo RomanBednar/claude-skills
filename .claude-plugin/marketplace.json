@@ -11,6 +11,14 @@
       "skills": [
         "./skills/test-plan"
       ]
+    },
+    {
+      "name": "wstg",
+      "description": "OWASP Web Security Testing Guide v4.2 — comprehensive web application penetration testing methodology with 91 test cases across 12 categories",
+      "source": "./",
+      "skills": [
+        "./skills/wstg"
+      ]
     }
   ]
 }
