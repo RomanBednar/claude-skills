@@ -19,6 +19,14 @@
       "skills": [
         "./skills/wstg"
       ]
+    },
+    {
+      "name": "design-doc",
+      "description": "OpenShift Storage epic design document authoring for ocp-storage-devel with dynamic template/repo sync and historical MR review guardrails",
+      "source": "./",
+      "skills": [
+        "./skills/design-doc"
+      ]
     }
   ]
 }
